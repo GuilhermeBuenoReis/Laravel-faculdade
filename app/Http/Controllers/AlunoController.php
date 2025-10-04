@@ -23,18 +23,18 @@ class AlunoController extends Controller
     {
         Aluno::create($request->all());
 
-        return redirect()->route('aluno.index');
+        return redirect()->route('alunos.index');
     }
 
     public function update(Request $request, Aluno $aluno)
     {
         $aluno->update($request->all());
-        return redirect()->route('aluno.index');
+        return redirect()->route('alunos.index');
     }
 
     public function destroy(Aluno $aluno)
     {
         $aluno->delete();
-        return redirect()->route('aluno.index');
+        return redirect()->route('alunos.index');
     }
 }

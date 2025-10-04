@@ -29,7 +29,7 @@
             </header>
         @endif
 
-        <!-- Page Content -->
+
         <main>
             @yield('slot')
         </main>
