@@ -35,6 +35,10 @@ new class extends Component {
                     <x-nav-link :href="route('alunos.index')" :active="request()->routeIs('alunos.*')" wire:navigate>
                         {{_('Alunos') }}
                     </x-nav-link>
+
+                    <x-nav-link :href="route('livros.index')" :active="request()->routeIs('livros.*')" wire:navigate>
+                        {{_('Livros') }}
+                    </x-nav-link>
                 </div>
             </div>
 
